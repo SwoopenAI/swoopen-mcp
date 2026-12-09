@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "swoopen": {
+      "url": "https://api.swoopenai.com/mcp",
+      "headers": {
+        "Authorization": "Bearer sk-YOUR_SWOOPEN_API_KEY"
+      }
+    }
+  }
+}
