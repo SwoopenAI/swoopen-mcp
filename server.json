@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.SwoopenAI/swoopen-mcp",
+  "title": "Swoopen AI Video & Image MCP",
+  "description": "Generate AI videos (Omni, Seedance 2.0/2.5 Flash) and 1K images via OAuth 2.1 or API key.",
+  "websiteUrl": "https://swoopenai.com",
+  "repository": {
+    "url": "https://github.com/SwoopenAI/swoopen-mcp",
+    "source": "github"
+  },
+  "version": "2.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.swoopenai.com/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Optional Bearer personal API key (`Bearer sk-...` from https://swoopenai.com/mcp). Omit when using OAuth 2.1.",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
