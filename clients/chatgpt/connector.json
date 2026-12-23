@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "swoopen": {
+      "type": "streamable-http",
+      "url": "https://api.swoopenai.com/mcp",
+      "auth": {
+        "type": "oauth2",
+        "protectedResourceMetadataUrl": "https://api.swoopenai.com/.well-known/oauth-protected-resource/mcp",
+        "authorizationServerMetadataUrl": "https://api.swoopenai.com/.well-known/oauth-authorization-server",
+        "registrationUrl": "https://api.swoopenai.com/oauth/register",
+        "scopes": ["credits:read", "generation:read", "generation:write"]
+      }
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "swoopen": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://api.swoopenai.com/mcp",
+        "--header",
+        "Authorization:Bearer sk-YOUR_SWOOPEN_API_KEY"
+      ]
+    }
+  }
+}

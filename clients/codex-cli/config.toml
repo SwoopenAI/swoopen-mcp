@@ -1,0 +1,7 @@
+# Copy into ~/.codex/config.toml
+# Then export SWOOPEN_API_KEY="sk-YOUR_SWOOPEN_API_KEY"
+# (Or remove bearer_token_env_var and run `codex mcp login swoopen` for OAuth 2.1)
+
+[mcp_servers.swoopen]
+url = "https://api.swoopenai.com/mcp"
+bearer_token_env_var = "SWOOPEN_API_KEY"
